@@ -7,7 +7,7 @@ These are the steps needed to create a release.
 
 ### :construction: Prepare
 1. checkout the `master` branch
-1. update the version number in `package.json` and `service-worker.js`
+1. update the version number in `package.json`, `service-worker.js` and `src/applauncher.js`
 1. commit and push `master`
 
 ### :rocket: Create build and publish
@@ -17,5 +17,5 @@ These are the steps needed to create a release.
 
 ### :construction: Post steps
 1. checkout the `master` branch
-1. update the version number in `package.json` and `service-worker.js`
+1. update the version number in `package.json`, `service-worker.js` and `src/applauncher.js`
 1. commit and push `master`
