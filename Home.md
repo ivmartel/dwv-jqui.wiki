@@ -3,7 +3,7 @@ Welcome to the dwv-jqui wiki!
 For now the wiki is used to store unordered notes...
 
 ## Build
-The project is set to build to the trunk folder on the gh-pages branch.
+These are the steps needed to create a release.
 
 ### :construction: Prepare
 1. checkout the `master` branch
